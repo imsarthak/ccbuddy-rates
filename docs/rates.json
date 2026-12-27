@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T01:54:54.271Z",
+ "updated": "2026-12-27T10:26:30.211Z",
  "merchants": [
   {
    "id": "malabar",
@@ -9,7 +9,7 @@
    "note": "Their One India One Gold Rate, as published on malabargoldanddiamonds.com.",
    "market": "Pan-India",
    "rate": {
-    "fetched": "2026-12-27T01:54:34.827Z",
+    "fetched": "2026-12-27T10:26:14.581Z",
     "buy24": 12725,
     "buy22": 11665,
     "ok": true
@@ -17,7 +17,6 @@
    "spark": [
     12736,
     12736,
-    12736,
     12747,
     12747,
     12747,
@@ -38,6 +37,7 @@
     12698,
     12698,
     12698,
+    12725,
     12725,
     12725,
     12725,
@@ -55,7 +55,7 @@
    "note": "Kalyan's online arm Candere — Hyderabad board.",
    "market": "Hyderabad",
    "rate": {
-    "fetched": "2026-12-27T01:54:34.983Z",
+    "fetched": "2026-12-27T10:26:15.070Z",
     "buy24": 12735,
     "buy22": 11665,
     "ok": true
@@ -63,7 +63,6 @@
    "spark": [
     12746,
     12746,
-    12746,
     12757,
     12757,
     12757,
@@ -84,6 +83,7 @@
     12707,
     12707,
     12707,
+    12735,
     12735,
     12735,
     12735,
@@ -101,7 +101,7 @@
    "note": "Wholesale refinery rate, 18% GST extra — the only board here with a published buyback.",
    "market": "Bengaluru",
    "rate": {
-    "fetched": "2026-12-27T01:54:37.682Z",
+    "fetched": "2026-12-27T10:26:16.665Z",
     "buy24": 13620,
     "buy22": 12610,
     "sell22": 12330,
@@ -110,7 +110,6 @@
    "spark": [
     13670,
     13670,
-    13670,
     13720,
     13720,
     13720,
@@ -128,6 +127,7 @@
     13540,
     13540,
     13540,
+    13620,
     13620,
     13620,
     13620,
@@ -148,7 +148,7 @@
    "note": "As published on their online store.",
    "market": "Pan-India",
    "rate": {
-    "fetched": "2026-12-27T01:54:38.196Z",
+    "fetched": "2026-12-27T10:26:17.176Z",
     "buy24": 12567,
     "buy22": 11632,
     "ok": true
@@ -156,7 +156,6 @@
    "spark": [
     12557,
     12557,
-    12557,
     12564,
     12564,
     12564,
@@ -174,6 +173,7 @@
     12407,
     12407,
     12407,
+    12567,
     12567,
     12567,
     12567,
@@ -194,7 +194,7 @@
    "note": "As published on their online store.",
    "market": "Bengaluru",
    "rate": {
-    "fetched": "2026-12-27T01:54:39.566Z",
+    "fetched": "2026-12-27T10:26:18.497Z",
     "buy24": 12725,
     "buy22": 11665,
     "ok": true
@@ -202,7 +202,6 @@
    "spark": [
     12764,
     12764,
-    12764,
     12736,
     12736,
     12736,
@@ -224,6 +223,7 @@
     12698,
     12698,
     12698,
+    12725,
     12725,
     12725,
     12725,
@@ -240,7 +240,7 @@
    "note": "Their Telangana board — Lalithaa rates vary by state.",
    "market": "Telangana",
    "rate": {
-    "fetched": "2026-12-27T01:54:41.119Z",
+    "fetched": "2026-12-27T10:26:20.009Z",
     "buy24": 12735,
     "buy22": 11665,
     "ok": true
@@ -248,7 +248,6 @@
    "spark": [
     12746,
     12746,
-    12746,
     12757,
     12757,
     12757,
@@ -269,6 +268,7 @@
     12707,
     12707,
     12707,
+    12735,
     12735,
     12735,
     12735,
@@ -286,7 +286,7 @@
    "note": "As published on their online store.",
    "market": "Chennai",
    "rate": {
-    "fetched": "2026-12-27T01:54:45.387Z",
+    "fetched": "2026-12-27T10:26:20.565Z",
     "buy24": 12735,
     "buy22": 11665,
     "ok": true
@@ -294,7 +294,6 @@
    "spark": [
     12746,
     12746,
-    12746,
     12757,
     12757,
     12757,
@@ -315,6 +314,7 @@
     12707,
     12707,
     12707,
+    12735,
     12735,
     12735,
     12735,
@@ -332,7 +332,7 @@
    "note": "As published on their online store.",
    "market": "Pan-India",
    "rate": {
-    "fetched": "2026-12-27T01:54:45.975Z",
+    "fetched": "2026-12-27T10:26:21.007Z",
     "buy24": 12725,
     "buy22": 11665,
     "ok": true
@@ -344,7 +344,6 @@
     12763,
     12763,
     12763,
-    12763,
     12747,
     12747,
     12747,
@@ -362,6 +361,7 @@
     12697,
     12697,
     12697,
+    12725,
     12725,
     12725,
     12725,
@@ -378,7 +378,7 @@
    "note": "Their published city board — rates vary by city.",
    "market": "Bengaluru",
    "rate": {
-    "fetched": "2026-12-27T01:54:46.489Z",
+    "fetched": "2026-12-27T10:26:21.449Z",
     "buy24": 12780,
     "buy22": 11715,
     "ok": true
@@ -390,7 +390,6 @@
     12818,
     12818,
     12818,
-    12818,
     12802,
     12802,
     12802,
@@ -411,6 +410,7 @@
     12753,
     12753,
     12753,
+    12780,
     12780,
     12780,
     12780
@@ -424,7 +424,7 @@
    "note": "As published on their online store. Their 24K is 995-fine, so it reads slightly under a 999 board.",
    "market": "Pan-India",
    "rate": {
-    "fetched": "2026-12-27T01:54:50.531Z",
+    "fetched": "2026-12-27T10:26:26.716Z",
     "buy24": 12721.98,
     "buy22": 11665,
     "ok": true
@@ -432,7 +432,6 @@
    "spark": [
     12732.89,
     12732.89,
-    12732.89,
     12743.8,
     12743.8,
     12743.8,
@@ -453,6 +452,7 @@
     12694.72,
     12694.72,
     12694.72,
+    12721.98,
     12721.98,
     12721.98,
     12721.98,
@@ -470,14 +470,13 @@
    "note": "Minted-bar buy price before GST — sits above a plain spot rate. 22K is derived.",
    "market": "Pan-India",
    "rate": {
-    "fetched": "2026-12-27T01:54:51.016Z",
+    "fetched": "2026-12-27T10:26:27.047Z",
     "buy24": 12942.81,
     "buy22": 11856,
     "derived22": true,
     "ok": true
    },
    "spark": [
-    12846.49,
     12925.74,
     12925.74,
     12925.74,
@@ -506,6 +505,7 @@
     12942.81,
     12942.81,
     12942.81,
+    12942.81,
     12942.81
    ]
   },
@@ -517,7 +517,7 @@
    "note": "Live bullion dealer board (999 fine, quoted per 10 g). 22K is derived; buyback included.",
    "market": "Bengaluru",
    "rate": {
-    "fetched": "2026-12-27T01:54:52.648Z",
+    "fetched": "2026-12-27T10:26:28.612Z",
     "buy24": 12596,
     "buy22": 11538,
     "derived22": true,
@@ -525,7 +525,6 @@
     "ok": true
    },
    "spark": [
-    12585,
     12631,
     12631,
     12619,
@@ -554,6 +553,7 @@
     12596,
     12596,
     12596,
+    12596,
     12596
    ]
   },
@@ -565,7 +565,7 @@
    "note": "Madurai board — the ticker on their rates page, per gram.",
    "market": "Madurai",
    "rate": {
-    "fetched": "2026-12-27T01:54:53.011Z",
+    "fetched": "2026-12-27T10:26:28.870Z",
     "buy24": 12725,
     "buy22": 11665,
     "ok": true
@@ -575,7 +575,6 @@
     12845,
     12845,
     12845,
-    12845,
     12764,
     12764,
     12764,
@@ -598,6 +597,7 @@
     12589,
     12589,
     12589,
+    12725,
     12725,
     12725,
     12725
@@ -611,13 +611,12 @@
    "note": "The rate list behind their online price calculator.",
    "market": "Pan-India",
    "rate": {
-    "fetched": "2026-12-27T01:54:54.271Z",
+    "fetched": "2026-12-27T10:26:30.210Z",
     "buy24": 12768,
     "buy22": 11704,
     "ok": true
    },
    "spark": [
-    12810,
     12810,
     12810,
     12791,
@@ -640,6 +639,7 @@
     12829,
     12829,
     12829,
+    12768,
     12768,
     12768,
     12768,
